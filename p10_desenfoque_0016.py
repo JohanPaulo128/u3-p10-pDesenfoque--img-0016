@@ -4,7 +4,7 @@
 import cv2  # Importa OpenCV para aplicar filtros de procesamiento de imágenes.
 import numpy as np  # Importa NumPy para construir el kernel (matriz) de convolución.
 import sys  # Importa Sys para cerrar el programa de forma segura si falta la imagen.
-
+print("Johan Paulo Aros NC 0016")
 # ==============================================================================
 # LECTURA DE LA IMAGEN ORIGINAL
 # ==============================================================================
